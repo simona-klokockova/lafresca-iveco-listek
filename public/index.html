@@ -67,27 +67,42 @@ select,input,button{font:inherit;color:inherit}
 .warn{background:var(--accent-soft);border-radius:8px;padding:10px 12px;font-size:.88rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 
 /* ---------- dokument: A4 na šířku, 1123 × 794 px, pevné barvy pro tisk ---------- */
-.ldoc{--fs:15px;--dk:#173B33;--tx:#25342E;width:1123px;height:794px;background:#fff;color:#000;font-family:"Aptos Display",Aptos,"Segoe UI","Helvetica Neue",Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden;position:relative;padding:22px 26px 24px}
+.ldoc{--g:#2f6b3f;--cr:#f6e0cd;--fs:12px;width:1123px;height:794px;background:#fff;color:#000;font-family:Montserrat,"Open Sans",sans-serif;display:flex;flex-direction:column;overflow:hidden;position:relative;padding:30px 36px 0}
+.ldoc .dh{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.ldoc .dh .lg{height:34px;width:auto;display:block}
+.ldoc .wk{text-align:right;line-height:1.25}
+.ldoc .wk b{display:block;font-size:10px;letter-spacing:.24em;font-weight:600;color:var(--g);text-transform:uppercase}
+.ldoc .wk span{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ldoc .tl{display:flex;align-items:baseline;gap:18px;margin:14px 0 12px}
+.ldoc h1{font-size:30px;font-weight:800;letter-spacing:-.01em;margin:0;line-height:1}
+.ldoc .acc{font-family:"LF Accent",cursive;color:var(--g);font-size:34px;line-height:1;transform:translateY(4px) rotate(-3deg);white-space:nowrap}
+.ldoc .loc{margin-left:auto;font-size:11px;font-weight:500;letter-spacing:.06em}
 .ldoc .gw{flex:1;min-height:0;display:flex;flex-direction:column}
-.ldoc table{width:100%;height:100%;border-collapse:collapse;table-layout:fixed;font-size:var(--fs);line-height:1.22}
-.ldoc col.c0{width:12.6%}
-.ldoc th,.ldoc td{border:1px solid #000;padding:4px 8px;vertical-align:middle;font-weight:700}
-.ldoc tr.hd th,.ldoc tr.hd td{border:0;font-size:calc(var(--fs)*1.38);padding:0 8px 10px;height:1px;white-space:nowrap;text-align:left}
-.ldoc tr.hd th{text-align:center}
-.ldoc tr.dn th{background:var(--dk);color:#fff;text-align:center;font-size:calc(var(--fs)*.88);height:1px;padding:7px 6px}
-.ldoc tr.dn th.c0,.ldoc tr.dt th.c0{background:#EDF3EC}
-.ldoc tr.dn th.tm{background:#8ED973}
-.ldoc tr.dn th small{display:block;font-size:1em;font-weight:700}
-.ldoc tr.dt th{background:#F2F2F2;text-align:center;font-size:calc(var(--fs)*.88);height:1px;padding:3px 6px;font-variant-numeric:tabular-nums}
-.ldoc tbody th{background:#fff;color:var(--dk);text-align:left}
-.ldoc tbody td{background:#fff;color:var(--tx)}
-.ldoc td .a{font-weight:400;font-size:.72em;white-space:nowrap}
-.ldoc td .e{font-weight:700}
-.ldoc tbody th i{display:block;font-style:normal;font-size:.85em;margin-top:2px;font-variant-numeric:tabular-nums}
-.ldoc td.zv{text-align:center;background:#EDF3EC;color:var(--dk);font-size:calc(var(--fs)*1.1)}
-.ldoc tfoot td{background:#FAF1E7;font-weight:400;font-size:calc(var(--fs)*.6);line-height:1.4;height:1px;padding:5px 8px;color:#000}
-.ldoc tfoot td b{font-weight:700}
-.ldoc.fhd{width:1280px;height:720px;padding:18px 24px 20px}
+.ldoc table{width:100%;height:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:var(--fs)}
+.ldoc thead th{background:var(--g);color:#fff;padding:7px 10px;text-align:left;font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;height:1px}
+.ldoc thead th span{display:block;font-weight:400;letter-spacing:.04em;font-size:10px;opacity:.9;font-variant-numeric:tabular-nums}
+.ldoc thead th:first-child{border-radius:10px 0 0 0}
+.ldoc thead th:last-child{border-radius:0 10px 0 0}
+.ldoc thead th.c0{width:158px}
+.ldoc tbody th{background:var(--cr);text-align:left;vertical-align:middle;padding:5px 10px;border-bottom:1px solid #fff}
+.ldoc tbody th b{display:block;font-weight:800;font-size:calc(var(--fs)*.92);line-height:1.2;color:var(--g)}
+.ldoc tbody th i{display:block;font-style:normal;font-weight:700;font-size:calc(var(--fs)*1.05);margin-top:2px;font-variant-numeric:tabular-nums}
+.ldoc tbody td{vertical-align:middle;padding:5px 10px;border-bottom:1px solid #e9dccf;border-left:1px solid #f1e8de;line-height:1.28}
+.ldoc tbody tr:last-child th,.ldoc tbody tr:last-child td{border-bottom:0}
+.ldoc td .n{font-weight:700}
+.ldoc td .s{font-weight:400;color:#222}
+.ldoc td .a{font-weight:500;color:var(--g);font-size:.82em;white-space:nowrap}
+.ldoc td .e{color:#999}
+.ldoc td.zv{text-align:center;font-weight:700;color:var(--g);background:#fbf3ec;font-size:calc(var(--fs)*1.1)}
+.ldoc .ft{margin:12px -36px 0;background:var(--cr);padding:10px 36px 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 28px;align-items:center;font-size:9.5px;line-height:1.45}
+.ldoc .ft .p{font-weight:700;font-size:11px}
+.ldoc .ft .al{color:#222}
+/* Full HD na šířku: 1280 × 720 px, export ×1,5 = 1920 × 1080 */
+.ldoc.fhd{width:1280px;height:720px;padding:24px 32px 0}
+.ldoc.fhd .tl{margin:10px 0 10px}
+.ldoc.fhd .ft{margin:10px -32px 0;padding:8px 32px 10px}
+.ldoc thead th em{display:block;font-style:normal;font-weight:700;letter-spacing:.04em;text-transform:none;font-size:10px;color:#cfe8c4}
+.ldoc thead th.tm{background:#3f8a52}
 .st-wrap{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .brand .st-wrap .st{margin-left:0}
 .login[hidden]{display:none}
@@ -167,7 +182,7 @@ const SET0 = {
     {id:"pec", t:"Čerstvě napečeno", k:"", on:false}
   ],
   ceny:{}, skupina:"kmen", sk:SK0, showPrices:false,
-  misto:"Iveco Bus", akcent:"",
+  misto:"Iveco Bus", akcent:"dobrou chuť",
   pozn:"Změna jídelního lístku vyhrazena. Informace o alergenech vám rádi sdělíme u výdeje."
 };
 const OLD_T = {"Menu I":"Menu I masové jídlo", "Menu II":"Menu II masové jídlo", "Bezmasé jídlo / salát":"Bezmasé jídlo/Zdravé jídlo/obědový salát"};
@@ -192,25 +207,25 @@ function docHtml(w){
   const g = set.sk[set.skupina] || SK0.kmen;
   const dd = d => String(d.getDate()).padStart(2,"0") + "." + String(d.getMonth()+1).padStart(2,"0") + "." + d.getFullYear();
   const short = d => d.getDate() + "." + (d.getMonth()+1) + ".";
-  const cols = `<colgroup><col class="c0">${DNY.map(() => "<col>").join("")}</colgroup>`;
-  const hd = `<tr class="hd"><th>${esc(set.misto)}</th><td>Týden: ${isoWeek(w.od)}</td><td colspan="4">Datum: ${short(dAt(w.od,0))}–${short(dAt(w.od,4))}</td></tr>`;
-  const dn = `<tr class="dn"><th class="c0"></th>${DNY.map((d,i) => { const tm = (w.z[i].tm || "").trim(); return `<th${tm ? ' class="tm"' : ""}>${d}${tm ? `<small>${esc(tm)}</small>` : ""}</th>`; }).join("")}</tr>`;
-  const dt = `<tr class="dt"><th class="c0"></th>${DNY.map((_,i) => `<th>${dd(dAt(w.od,i))}</th>`).join("")}</tr>`;
-  const rows = L.map((l, r) => `<tr><th>${esc(l.t)}${set.showPrices && price(set.ceny[l.id]) ? `<i>${price(set.ceny[l.id])}</i>` : ""}</th>` +
+  const head = DNY.map((d,i) => { const tm = (w.z[i].tm || "").trim(); return `<th${tm ? ' class="tm"' : ""}>${d}${tm ? `<em>${esc(tm)}</em>` : ""}<span>${dd(dAt(w.od,i))}</span></th>`; }).join("");
+  const rows = L.map((l, r) => `<tr><th><b>${esc(l.t)}</b>${set.showPrices && price(set.ceny[l.id]) ? `<i>${price(set.ceny[l.id])}</i>` : ""}</th>` +
     DNY.map((_, i) => {
       const z = w.z[i];
       if (z.on) return r === 0 ? `<td class="zv" rowspan="${L.length}">${esc(z.t)}</td>` : "";
       const c = cell(w, l.id, i);
       if (!c.n && !c.s) return `<td><span class="e">—</span></td>`;
-      return `<td>${esc(c.n && c.s ? c.n + (/^(a|i|s|se|z|ze|na|v|ve|do|k|ke|po|pod|od|bez|nebo)\s/.test(c.s) ? " " : ", ") + c.s : c.n || c.s)}${c.a ? ` <span class="a">(${esc(c.a)})</span>` : ""}</td>`;
+      const sep = c.n && c.s ? (/^(a|i|s|se|z|ze|na|v|ve|do|k|ke|po|pod|od|bez|nebo)\s/.test(c.s) ? " " : ", ") : "";
+      return `<td>${c.n ? `<span class="n">${esc(c.n)}</span>` : ""}${c.s ? `${sep}<span class="s">${esc(c.s)}</span>` : ""}${c.a ? ` <span class="a">(${esc(c.a)})</span>` : ""}</td>`;
     }).join("") + `</tr>`).join("");
-  const ft = [set.pozn ? esc(set.pozn) : "", set.showPrices && g.f ? `<b>${esc(g.f)}</b>` : "", ALG].filter(Boolean).join(" &nbsp;·&nbsp; ");
   return `<div class="ldoc${$("fmt").value === "FHD" ? " fhd" : ""}">
-  <div class="gw"><table>${cols}<thead>${hd}${dn}${dt}</thead><tbody>${rows}</tbody><tfoot><tr><td colspan="6">${ft}</td></tr></tfoot></table></div>
+  <div class="dh"><img class="lg" src="${LOGO}" alt="La Fresca Cantina &amp; Café"><div class="wk"><b>Týden: ${isoWeek(w.od)}</b><span>Datum: ${short(dAt(w.od,0))}–${short(dAt(w.od,4))}</span></div></div>
+  <div class="tl"><h1>JÍDELNÍ LÍSTEK</h1>${set.akcent ? `<span class="acc">${esc(set.akcent)}</span>` : ""}<span class="loc">${esc(set.misto)}</span></div>
+  <div class="gw"><table><thead><tr><th class="c0"></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="ft"><span class="p">${set.showPrices ? esc(g.f) : ""}</span><span>${esc(set.pozn)}</span><span></span><span class="al">${ALG}</span></div>
 </div>`;
 }
 function fit(el){
-  let fs = 16; el.style.setProperty("--fs", fs + "px");
+  let fs = 13; el.style.setProperty("--fs", fs + "px");
   const tb = el.querySelector("table"), gw = el.querySelector(".gw");
   while (fs > 7.5 && (tb.offsetHeight > gw.clientHeight + 1 || el.scrollHeight > el.clientHeight + 1)){ fs -= .25; el.style.setProperty("--fs", fs + "px"); }
 }
@@ -252,7 +267,8 @@ function renderPanel(){
       <div class="fgrid">
         <div class="fld"><label for="grp">Cenová skupina</label><select id="grp">${Object.entries(set.sk).map(([k,g]) => `<option value="${k}" ${k===set.skupina?"selected":""}>${esc(g.n)}</option>`).join("")}</select></div>
         <label class="fld chk"><input type="checkbox" id="showP" ${set.showPrices?"checked":""}> Zobrazit ceny na lístku</label>
-        <div class="fld"><label for="misto">Text v záhlaví vlevo</label><input id="misto" value="${esc(set.misto)}"></div>
+        <div class="fld"><label for="misto">Provozovna</label><input id="misto" value="${esc(set.misto)}"></div>
+        <div class="fld"><label for="akc">Ručně psaný text u nadpisu</label><input id="akc" value="${esc(set.akcent)}" maxlength="30"></div>
         <div class="fld" style="grid-column:1/-1"><label for="pozn">Poznámka dole</label><input id="pozn" value="${esc(set.pozn)}"></div>
       </div>
       <div class="acts"><button class="btn sm" type="button" id="saveSet">Uložit linie, ceny a texty</button></div>`;
