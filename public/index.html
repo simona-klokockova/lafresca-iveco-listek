@@ -67,40 +67,27 @@ select,input,button{font:inherit;color:inherit}
 .warn{background:var(--accent-soft);border-radius:8px;padding:10px 12px;font-size:.88rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 
 /* ---------- dokument: A4 na šířku, 1123 × 794 px, pevné barvy pro tisk ---------- */
-.ldoc{--g:#2f6b3f;--cr:#f6e0cd;--fs:12px;width:1123px;height:794px;background:#fff;color:#000;font-family:Montserrat,"Open Sans",sans-serif;display:flex;flex-direction:column;overflow:hidden;position:relative;padding:30px 36px 0}
-.ldoc .dh{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
-.ldoc .dh .lg{height:34px;width:auto;display:block}
-.ldoc .wk{text-align:right;line-height:1.25}
-.ldoc .wk b{display:block;font-size:10px;letter-spacing:.24em;font-weight:600;color:var(--g);text-transform:uppercase}
-.ldoc .wk span{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.ldoc .tl{display:flex;align-items:baseline;gap:18px;margin:14px 0 12px}
-.ldoc h1{font-size:30px;font-weight:800;letter-spacing:-.01em;margin:0;line-height:1}
-.ldoc .acc{font-family:"LF Accent",cursive;color:var(--g);font-size:34px;line-height:1;transform:translateY(4px) rotate(-3deg);white-space:nowrap}
-.ldoc .loc{margin-left:auto;font-size:11px;font-weight:500;letter-spacing:.06em}
+.ldoc{--fs:15px;--dk:#173B33;--tx:#25342E;width:1123px;height:794px;background:#fff;color:#000;font-family:"Aptos Display",Aptos,"Segoe UI","Helvetica Neue",Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden;position:relative;padding:22px 26px 24px}
 .ldoc .gw{flex:1;min-height:0;display:flex;flex-direction:column}
-.ldoc table{width:100%;height:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:var(--fs)}
-.ldoc thead th{background:var(--g);color:#fff;padding:7px 10px;text-align:left;font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;height:1px}
-.ldoc thead th span{display:block;font-weight:400;letter-spacing:.04em;font-size:10px;opacity:.9;font-variant-numeric:tabular-nums}
-.ldoc thead th:first-child{border-radius:10px 0 0 0}
-.ldoc thead th:last-child{border-radius:0 10px 0 0}
-.ldoc thead th.c0{width:158px}
-.ldoc tbody th{background:var(--cr);text-align:left;vertical-align:middle;padding:5px 10px;border-bottom:1px solid #fff}
-.ldoc tbody th b{display:block;font-weight:800;font-size:calc(var(--fs)*.92);line-height:1.2;color:var(--g)}
-.ldoc tbody th i{display:block;font-style:normal;font-weight:700;font-size:calc(var(--fs)*1.05);margin-top:2px;font-variant-numeric:tabular-nums}
-.ldoc tbody td{vertical-align:middle;padding:5px 10px;border-bottom:1px solid #e9dccf;border-left:1px solid #f1e8de;line-height:1.28}
-.ldoc tbody tr:last-child th,.ldoc tbody tr:last-child td{border-bottom:0}
-.ldoc td .n{font-weight:700}
-.ldoc td .s{font-weight:400;color:#222}
-.ldoc td .a{font-weight:500;color:var(--g);font-size:.82em;white-space:nowrap}
-.ldoc td .e{color:#999}
-.ldoc td.zv{text-align:center;font-weight:700;color:var(--g);background:#fbf3ec;font-size:calc(var(--fs)*1.1)}
-.ldoc .ft{margin:12px -36px 0;background:var(--cr);padding:10px 36px 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 28px;align-items:center;font-size:9.5px;line-height:1.45}
-.ldoc .ft .p{font-weight:700;font-size:11px}
-.ldoc .ft .al{color:#222}
-/* Full HD na šířku: 1280 × 720 px, export ×1,5 = 1920 × 1080 */
-.ldoc.fhd{width:1280px;height:720px;padding:24px 32px 0}
-.ldoc.fhd .tl{margin:10px 0 10px}
-.ldoc.fhd .ft{margin:10px -32px 0;padding:8px 32px 10px}
+.ldoc table{width:100%;height:100%;border-collapse:collapse;table-layout:fixed;font-size:var(--fs);line-height:1.22}
+.ldoc col.c0{width:12.6%}
+.ldoc th,.ldoc td{border:1px solid #000;padding:4px 8px;vertical-align:middle;font-weight:700}
+.ldoc tr.hd th,.ldoc tr.hd td{border:0;font-size:calc(var(--fs)*1.38);padding:0 8px 10px;height:1px;white-space:nowrap;text-align:left}
+.ldoc tr.hd th{text-align:center}
+.ldoc tr.dn th{background:var(--dk);color:#fff;text-align:center;font-size:calc(var(--fs)*.88);height:1px;padding:7px 6px}
+.ldoc tr.dn th.c0,.ldoc tr.dt th.c0{background:#EDF3EC}
+.ldoc tr.dn th.tm{background:#8ED973}
+.ldoc tr.dn th small{display:block;font-size:1em;font-weight:700}
+.ldoc tr.dt th{background:#F2F2F2;text-align:center;font-size:calc(var(--fs)*.88);height:1px;padding:3px 6px;font-variant-numeric:tabular-nums}
+.ldoc tbody th{background:#fff;color:var(--dk);text-align:left}
+.ldoc tbody td{background:#fff;color:var(--tx)}
+.ldoc td .a{font-weight:400;font-size:.72em;white-space:nowrap}
+.ldoc td .e{font-weight:700}
+.ldoc tbody th i{display:block;font-style:normal;font-size:.85em;margin-top:2px;font-variant-numeric:tabular-nums}
+.ldoc td.zv{text-align:center;background:#EDF3EC;color:var(--dk);font-size:calc(var(--fs)*1.1)}
+.ldoc tfoot td{background:#FAF1E7;font-weight:400;font-size:calc(var(--fs)*.6);line-height:1.4;height:1px;padding:5px 8px;color:#000}
+.ldoc tfoot td b{font-weight:700}
+.ldoc.fhd{width:1280px;height:720px;padding:18px 24px 20px}
 .st-wrap{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .brand .st-wrap .st{margin-left:0}
 .login[hidden]{display:none}
@@ -120,7 +107,7 @@ body.ro #save, body.ro #saveSet, body.ro #askDel{display:none!important}
   <div class="bar">
     <h2 id="wkTitle">Týden</h2>
     <select id="weeks" aria-label="Uložené týdny"><option value="">Uložené týdny…</option></select>
-    <span class="btn ghost file">Načíst z Excelu<input type="file" id="xlsx" accept=".xlsx,.xls" aria-label="Načíst jídelníček z Excelu"></span>
+    <span class="btn ghost file">Načíst z Excelu<input type="file" id="xlsx" accept=".xlsx,.xls,.ods" aria-label="Načíst jídelníček z Excelu"></span>
     <select id="sheets" aria-label="List v Excelu" hidden></select>
     <button class="btn ghost" type="button" id="newWeek">Nový týden</button>
     <button class="btn" type="button" id="save">Uložit týden</button>
@@ -171,25 +158,28 @@ const SET0 = {
   lines:[
     {id:"vyv", t:"Polévka vývarová", k:"pol1", on:true},
     {id:"zah", t:"Polévka zahuštěná", k:"pol2", on:true},
-    {id:"m1", t:"Menu I", k:"k1", on:true},
-    {id:"m2", t:"Menu II", k:"k1", on:true},
+    {id:"m1", t:"Menu I masové jídlo", k:"k1", on:true},
+    {id:"m2", t:"Menu II masové jídlo", k:"k1", on:true},
     {id:"min", t:"Minutkové jídlo", k:"k2", on:true},
-    {id:"bez", t:"Bezmasé jídlo / salát", k:"k2", on:true},
+    {id:"bez", t:"Bezmasé jídlo/Zdravé jídlo/obědový salát", k:"k2", on:true},
     {id:"spec", t:"Specialita šéfkuchaře", k:"k3", on:true},
     {id:"sl", t:"Sladké jídlo", k:"sl", on:true},
     {id:"pec", t:"Čerstvě napečeno", k:"", on:false}
   ],
   ceny:{}, skupina:"kmen", sk:SK0, showPrices:false,
-  misto:"La Fresca IVECO · Vysoké Mýto", akcent:"dobrou chuť",
+  misto:"Iveco Bus", akcent:"",
   pozn:"Změna jídelního lístku vyhrazena. Informace o alergenech vám rádi sdělíme u výdeje."
 };
+const OLD_T = {"Menu I":"Menu I masové jídlo", "Menu II":"Menu II masové jídlo", "Bezmasé jídlo / salát":"Bezmasé jídlo/Zdravé jídlo/obědový salát"};
+function migrate(s){ (s.lines||[]).forEach(l => { if (OLD_T[l.t]) l.t = OLD_T[l.t]; }); if (!s.misto || s.misto === "La Fresca IVECO · Vysoké Mýto") s.misto = "Iveco Bus"; }
 function applyGroup(s){ const g = s.sk[s.skupina] || SK0.kmen; s.lines.forEach(l => { s.ceny[l.id] = l.k ? g[l.k] : (s.ceny[l.id] ?? ""); }); }
 let set = JSON.parse(JSON.stringify(SET0)); applyGroup(set);
 
 /* týden 4 z Excelu (IVECO_zdrojová data+JL.xlsx, list „Týden 4“) – výchozí stav, než se načtou uložené týdny */
 const DEFAULT_WEEK = {"od": "2027-01-25", "zdroj": "Týden 4", "c": {"vyv": [{"n": "Francouzská cibulačka", "s": "sýrové krutony", "a": "1, 7, 9"}, {"n": "Kuřecí vývar s kukuřicí a karotkou", "s": "", "a": "9"}, {"n": "Hovězí vývar se zeleninou", "s": "krupicí a vejcem", "a": "1, 3, 9"}, {"n": "Zeleninový vývar s fenyklem a kuskusem", "s": "", "a": "1, 9"}, {"n": "Drůbeží vývar s těstovinou a pórkem", "s": "", "a": "1, 3, 9"}], "zah": [{"n": "Hrstková polévka s kořenovou zeleninou a uzeným masem", "s": "", "a": "1, 9"}, {"n": "Zeleninový krém se smetanou a krutony", "s": "", "a": "1, 7, 9"}, {"n": "Kapustová polévka s klobásou", "s": "", "a": "1, 9"}, {"n": "Mexická fazolová polévka s uzeninou", "s": "", "a": "9"}, {"n": "Batátový krém s červenou čočkou", "s": "", "a": "7, 9"}], "m1": [{"n": "Savojské brambory", "s": "zapečené se slaninou, cibulí a sýrem, sladko-kyselý zelný salát s okurkou a mrkví", "a": "7"}, {"n": "Plněný paprikový lusk s mletým vepřovým masem", "s": "rajčatová omáčka, těstoviny / houskové knedlíky", "a": "1, 3, 7"}, {"n": "Segedínský guláš", "s": "houskový knedlík", "a": "1, 3, 7, 9"}, {"n": "Znojemská hovězí pečeně", "s": "dušená rýže / houskové knedlíky", "a": "1, 3, 9"}, {"n": "Naše uzená vepřová krkovička", "s": "čočka na kyselo, sterilovaná okurka, smažená cibulka", "a": "1"}], "m2": [{"n": "Kuřecí roláda se sušenými rajčaty", "s": "bramborová kaše", "a": "7"}, {"n": "Pečené kuřecí stehno", "s": "dušená kapusta se slaninou, vařené brambory", "a": "1"}, {"n": "Zapečené fleky s uzeným masem a vejcem", "s": "kyselá okurka", "a": "1, 3, 7"}, {"n": "Kuřecí stripsy s bylinkovým dipem", "s": "míchaný zeleninový salát, rozpečená bagetka", "a": "1, 3, 7"}, {"n": "Krůtí stehno na smetaně těstoviny / houskový knedlík", "s": "", "a": "1, 3, 7, 9"}], "min": [{"n": "Hovězí pad kra pao se sázeným vejcem", "s": "jasmínová rýže", "a": "1, 3, 4, 6"}, {"n": "Vepřová panenka s houbovou omáčkou", "s": "bramborovými rosti, pečená kořenová zelenina", "a": "1, 7, 9"}, {"n": "Kuřecí gyros s tzatziki", "s": "pita chléb, zelný salát", "a": "1, 7"}, {"n": "Asijské vepřové stir-fry se zelenými fazolkami a sezamem", "s": "vaječné nudle", "a": "1, 3, 6, 11"}, {"n": "Kuře pečené s chilli, medem a citronem", "s": "bylinkový kuskus", "a": "1"}], "bez": [{"n": "Hlivovo-žampionový perkelt se smetanou", "s": "tarhona", "a": "1, 3, 7"}, {"n": "Salát z pečené řepy a čočky s kozím sýrem", "s": "celozrnný chléb", "a": "1, 7"}, {"n": "Smažený květák s vařeným bramborem", "s": "tatarská omáčka", "a": "1, 3, 7, 10"}, {"n": "Fusilli Arrabbiata s rajčaty", "s": "česnekem, chilli a parmazánem", "a": "1, 7"}, {"n": "Tofu Tikka Masala", "s": "rajčatová omáčka, rýže Basmati", "a": "6, 7"}], "spec": [{"n": "Mořský vlk s pečenými grenailemi s cuketou a mrkví", "s": "bylinkové máslo", "a": "4, 7, 9"}, {"n": "Hovězí hrudí s kouřovou BBQ omáčkou", "s": "rýže s fazolemi, zelný salát", "a": "10"}, {"n": "Jelení ragú s kořenovou zeleninou", "s": "bramborová kaše", "a": "1, 7, 9"}, {"n": "Pomalu pečené jehněčí na česneku a majoránce", "s": "listový špenát, bramborové šišky", "a": "1, 3, 7"}, {"n": "Hovězí pečeně na tmavém pivu", "s": "bramborovo-křenové pyré", "a": "1, 7, 9"}], "sl": [{"n": "", "s": "", "a": ""}, {"n": "Jablečná žemlovka s tvarohem", "s": "", "a": "1, 3, 7"}, {"n": "", "s": "", "a": ""}, {"n": "Bavorské vdolky s povidly a tvarohem", "s": "", "a": "1, 3, 7"}, {"n": "", "s": "", "a": ""}], "pec": [{"n": "Litý švestkový koláč s drobenkou", "s": "110 g", "a": "1, 3, 7"}, {"n": "Kynutá buchta plněná švestkovými povidly", "s": "100 g", "a": "1, 3, 7"}, {"n": "Mramorová bábovka s vanilkou a kakaem", "s": "90 g", "a": "1, 3, 7"}, {"n": "Pečený tvarohový řez s meruňkami", "s": "110 g", "a": "1, 3, 7"}, {"n": "Mrkvový řez s pomerančovou polevou", "s": "100 g", "a": "1, 3, 7"}]}, "z": [{"on": false, "t": "Státní svátek – zavřeno"}, {"on": false, "t": "Státní svátek – zavřeno"}, {"on": false, "t": "Státní svátek – zavřeno"}, {"on": false, "t": "Státní svátek – zavřeno"}, {"on": false, "t": "Státní svátek – zavřeno"}], "upraveno": "2026-12-01T11:00:00Z"};
-function blank(od){ return {od, c:{}, z:DNY.map(() => ({on:false, t:"Státní svátek – zavřeno"}))}; }
-function norm(w){ const b = blank(w.od); Object.entries(w.c||{}).forEach(([k,arr]) => { b.c[k] = DNY.map((_,i) => ({n:arr?.[i]?.n||"", s:arr?.[i]?.s||"", a:arr?.[i]?.a||""})); }); (w.z||[]).slice(0,5).forEach((z,i) => b.z[i] = {on:!!z.on, t:z.t||"Státní svátek – zavřeno"}); if (w.zdroj) b.zdroj = w.zdroj; return b; }
+const TM0 = i => i === 2 ? "Italská inspirace" : "";
+function blank(od){ return {od, c:{}, z:DNY.map((_,i) => ({on:false, t:"Státní svátek – zavřeno", tm:TM0(i)}))}; }
+function norm(w){ const b = blank(w.od); Object.entries(w.c||{}).forEach(([k,arr]) => { b.c[k] = DNY.map((_,i) => ({n:arr?.[i]?.n||"", s:arr?.[i]?.s||"", a:arr?.[i]?.a||""})); }); (w.z||[]).slice(0,5).forEach((z,i) => b.z[i] = {on:!!z.on, t:z.t||"Státní svátek – zavřeno", tm:typeof z.tm === "string" ? z.tm : TM0(i)}); if (w.zdroj) b.zdroj = w.zdroj; return b; }
 const cell = (w, id, i) => (w.c[id] ||= DNY.map(() => ({n:"",s:"",a:""})))[i];
 
 let week = norm(DEFAULT_WEEK), weeks = [], dirty = false, tab = 0, col = null, setRef = null, wb = null, sheetList = [];
@@ -200,24 +190,27 @@ const ALG = "Alergeny: 1 obiloviny s lepkem · 2 korýši · 3 vejce · 4 ryby �
 function docHtml(w){
   const L = set.lines.filter(l => l.on);
   const g = set.sk[set.skupina] || SK0.kmen;
-  const head = DNY.map((d,i) => `<th>${d}<span>${dm(dAt(w.od,i))}</span></th>`).join("");
-  const rows = L.map((l, r) => `<tr><th><b>${esc(l.t)}</b>${set.showPrices && price(set.ceny[l.id]) ? `<i>${price(set.ceny[l.id])}</i>` : ""}</th>` +
+  const dd = d => String(d.getDate()).padStart(2,"0") + "." + String(d.getMonth()+1).padStart(2,"0") + "." + d.getFullYear();
+  const short = d => d.getDate() + "." + (d.getMonth()+1) + ".";
+  const cols = `<colgroup><col class="c0">${DNY.map(() => "<col>").join("")}</colgroup>`;
+  const hd = `<tr class="hd"><th>${esc(set.misto)}</th><td>Týden: ${isoWeek(w.od)}</td><td colspan="4">Datum: ${short(dAt(w.od,0))}–${short(dAt(w.od,4))}</td></tr>`;
+  const dn = `<tr class="dn"><th class="c0"></th>${DNY.map((d,i) => { const tm = (w.z[i].tm || "").trim(); return `<th${tm ? ' class="tm"' : ""}>${d}${tm ? `<small>${esc(tm)}</small>` : ""}</th>`; }).join("")}</tr>`;
+  const dt = `<tr class="dt"><th class="c0"></th>${DNY.map((_,i) => `<th>${dd(dAt(w.od,i))}</th>`).join("")}</tr>`;
+  const rows = L.map((l, r) => `<tr><th>${esc(l.t)}${set.showPrices && price(set.ceny[l.id]) ? `<i>${price(set.ceny[l.id])}</i>` : ""}</th>` +
     DNY.map((_, i) => {
       const z = w.z[i];
       if (z.on) return r === 0 ? `<td class="zv" rowspan="${L.length}">${esc(z.t)}</td>` : "";
       const c = cell(w, l.id, i);
       if (!c.n && !c.s) return `<td><span class="e">—</span></td>`;
-      return `<td>${c.n ? `<span class="n">${esc(c.n)}</span>` : ""}${c.s ? `${c.n ? ", " : ""}<span class="s">${esc(c.s)}</span>` : ""}${c.a ? ` <span class="a">(${esc(c.a)})</span>` : ""}</td>`;
+      return `<td>${esc(c.n && c.s ? c.n + (/^(a|i|s|se|z|ze|na|v|ve|do|k|ke|po|pod|od|bez|nebo)\s/.test(c.s) ? " " : ", ") + c.s : c.n || c.s)}${c.a ? ` <span class="a">(${esc(c.a)})</span>` : ""}</td>`;
     }).join("") + `</tr>`).join("");
+  const ft = [set.pozn ? esc(set.pozn) : "", set.showPrices && g.f ? `<b>${esc(g.f)}</b>` : "", ALG].filter(Boolean).join(" &nbsp;·&nbsp; ");
   return `<div class="ldoc${$("fmt").value === "FHD" ? " fhd" : ""}">
-  <div class="dh"><img class="lg" src="${LOGO}" alt="La Fresca Cantina &amp; Café"><div class="wk"><b>${isoWeek(w.od)}. týden</b><span>${range(w.od)}</span></div></div>
-  <div class="tl"><h1>JÍDELNÍ LÍSTEK</h1>${set.akcent ? `<span class="acc">${esc(set.akcent)}</span>` : ""}<span class="loc">${esc(set.misto)}</span></div>
-  <div class="gw"><table><thead><tr><th class="c0"></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>
-  <div class="ft"><span class="p">${set.showPrices ? esc(g.f) : ""}</span><span>${esc(set.pozn)}</span><span></span><span class="al">${ALG}</span></div>
+  <div class="gw"><table>${cols}<thead>${hd}${dn}${dt}</thead><tbody>${rows}</tbody><tfoot><tr><td colspan="6">${ft}</td></tr></tfoot></table></div>
 </div>`;
 }
 function fit(el){
-  let fs = 13; el.style.setProperty("--fs", fs + "px");
+  let fs = 16; el.style.setProperty("--fs", fs + "px");
   const tb = el.querySelector("table"), gw = el.querySelector(".gw");
   while (fs > 7.5 && (tb.offsetHeight > gw.clientHeight + 1 || el.scrollHeight > el.clientHeight + 1)){ fs -= .25; el.style.setProperty("--fs", fs + "px"); }
 }
@@ -240,7 +233,7 @@ function renderPanel(){
   const P = $("panel");
   if (tab < 5){
     const i = tab, z = week.z[i];
-    P.innerHTML = `<p class="hint">Alergeny piště čísly oddělenými čárkou, na lístku se ukážou v závorce za jídlem a jsou i v PDF a PNG. U týdnů 1–5 jsou doplněné jako návrh podle složení jídel, před tiskem je ověřte s kuchyní.</p><div class="zav"><label><input type="checkbox" data-zon="${i}" ${z.on?"checked":""}> Svátek / zavřeno</label>${z.on ? `<input type="text" data-zt="${i}" value="${esc(z.t)}" aria-label="Text místo jídel">` : ""}</div>` +
+    P.innerHTML = `<p class="hint">Alergeny piště čísly oddělenými čárkou, na lístku se ukážou v závorce za jídlem a jsou i v PDF a PNG. U týdnů 1–5 jsou doplněné jako návrh podle složení jídel, před tiskem je ověřte s kuchyní.</p><div class="zav"><label for="tm${i}">Téma dne pod názvem dne</label><input type="text" id="tm${i}" data-ztm="${i}" value="${esc(z.tm||"")}" placeholder="např. Italská inspirace" maxlength="40"></div><div class="zav"><label><input type="checkbox" data-zon="${i}" ${z.on?"checked":""}> Svátek / zavřeno</label>${z.on ? `<input type="text" data-zt="${i}" value="${esc(z.t)}" aria-label="Text místo jídel">` : ""}</div>` +
       (z.on ? "" : `<div class="erow h"><span>Linie</span><span>Jídlo</span><span>Příloha / doplněk</span><span>Alergeny</span></div>` +
       set.lines.map(l => { const c = cell(week, l.id, i); return `<div class="erow"${l.on ? "" : ' style="opacity:.55" title="Linie je na lístku skrytá"'}><span class="ln">${esc(l.t)}${l.on ? "" : " (skrytá)"}</span>
         <input type="text" data-l="${l.id}" data-f="n" value="${esc(c.n)}" aria-label="${DNY[i]} ${esc(l.t)} jídlo">
@@ -259,8 +252,7 @@ function renderPanel(){
       <div class="fgrid">
         <div class="fld"><label for="grp">Cenová skupina</label><select id="grp">${Object.entries(set.sk).map(([k,g]) => `<option value="${k}" ${k===set.skupina?"selected":""}>${esc(g.n)}</option>`).join("")}</select></div>
         <label class="fld chk"><input type="checkbox" id="showP" ${set.showPrices?"checked":""}> Zobrazit ceny na lístku</label>
-        <div class="fld"><label for="misto">Provozovna</label><input id="misto" value="${esc(set.misto)}"></div>
-        <div class="fld"><label for="akc">Ručně psaný text u nadpisu</label><input id="akc" value="${esc(set.akcent)}" maxlength="30"></div>
+        <div class="fld"><label for="misto">Text v záhlaví vlevo</label><input id="misto" value="${esc(set.misto)}"></div>
         <div class="fld" style="grid-column:1/-1"><label for="pozn">Poznámka dole</label><input id="pozn" value="${esc(set.pozn)}"></div>
       </div>
       <div class="acts"><button class="btn sm" type="button" id="saveSet">Uložit linie, ceny a texty</button></div>`;
@@ -275,6 +267,7 @@ $("panel").addEventListener("input", e => {
   const t = e.target, d = t.dataset;
   if (d.l){ cell(week, d.l, tab)[d.f] = t.value; mark(); return; }
   if (d.zt != null){ week.z[+d.zt].t = t.value; mark(); return; }
+  if (d.ztm != null){ week.z[+d.ztm].tm = t.value; mark(); return; }
   if (d.lt){ set.lines.find(l => l.id === d.lt).t = t.value; queuePv(); return; }
   if (d.lp){ set.ceny[d.lp] = t.value === "" ? "" : +t.value; queuePv(); return; }
   if (t.id === "misto"){ set.misto = t.value; queuePv(); } else if (t.id === "akc"){ set.akcent = t.value; queuePv(); } else if (t.id === "pozn"){ set.pozn = t.value; queuePv(); }
@@ -332,6 +325,7 @@ function parseSheet(rows){
     if (m) od = new Date(+m[3], +m[2]-1, +m[1]);
     else if ((m = txt.match(/(\d{1,2})\.\s*(\d{1,2})\.\s*[-–]/))){ const now = new Date(); od = new Date(now.getFullYear(), +m[2]-1, +m[1]); if (od < dAt(ymd(now), -60)) od.setFullYear(od.getFullYear()+1); } }
   const w = blank(ymd(monday(od || dAt(week.od, 7)))); let found = 0;
+  dcols.forEach((j, i) => { const t = String(rows[hi][j] ?? "").replace(/\r/g, "").trim(); const nl = t.indexOf("\n"); w.z[i].tm = nl > 0 ? t.slice(nl + 1).replace(/\s+/g, " ").trim() : ""; });
   rows.slice(hi + 1).forEach(r => { const id = lineOf(r[0]); if (!id) return; w.c[id] = dcols.map(j => splitDish(r[j])); found += w.c[id].filter(x => x.n).length; });
   return {w, found, dated: !!od};
 }
@@ -364,7 +358,9 @@ $("xlsx").addEventListener("change", async e => {
   try {
     await loadXlsx();
     wb = XLSX.read(await f.arrayBuffer(), {type:"array", cellDates:true});
-    sheetList = wb.SheetNames.filter(n => /^t[ýy]den\s*\d+$/i.test(n.trim()));
+    const num = n => +(n.match(/\d+/) || [0])[0];
+    sheetList = wb.SheetNames.filter(n => /^t\s*\d+\s*_?\s*tisk$/i.test(n.trim())).sort((a,b) => num(a) - num(b));
+    if (!sheetList.length) sheetList = wb.SheetNames.filter(n => /^t[ýy]den[\s_]*\d+$/i.test(n.trim())).sort((a,b) => num(a) - num(b));
     if (!sheetList.length) sheetList = wb.SheetNames.filter(n => { const r = XLSX.utils.sheet_to_json(wb.Sheets[n], {header:1, defval:""}); return r.some(x => x.some(c => fold(c) === "PONDELI")); });
     if (!sheetList.length){ msg("V souboru jsem nenašla žádný list s jídelníčkem (dny Pondělí–Pátek)."); return; }
     const pr = readPrices();
@@ -535,7 +531,7 @@ if (document.fonts) document.fonts.ready.then(renderPv);
   const db = serverDb();
   api("/api/admin/me").then(d => { setAdmin(!!d.admin); if (!d.admin && new URLSearchParams(location.search).has("admin")){ $("loginForm").hidden = false; $("heslo").focus(); } }).catch(() => setAdmin(false));
   col = db.collection("iveco_tydny"); setRef = db.doc("iveco_nastaveni/hlavni");
-  setRef.onSnapshot(s => { if (s.exists){ const d = JSON.parse(JSON.stringify(s.data() || {})); set = {...JSON.parse(JSON.stringify(SET0)), ...d, sk:{...SK0, ...(d.sk||{})}}; if (tab === 9) renderPanel(); renderPv(); } }, () => {});
+  setRef.onSnapshot(s => { if (s.exists){ const d = JSON.parse(JSON.stringify(s.data() || {})); set = {...JSON.parse(JSON.stringify(SET0)), ...d, sk:{...SK0, ...(d.sk||{})}}; migrate(set); if (tab === 9) renderPanel(); renderPv(); } }, () => {});
   let first = true;
   col.onSnapshot(s => {
     clearTimeout(t);
