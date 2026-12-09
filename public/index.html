@@ -128,7 +128,6 @@ body.ro #save, body.ro #saveSet, body.ro #askDel{display:none!important}
     <button class="btn" type="button" id="save">Uložit týden</button>
     <select id="fmt" aria-label="Formát"><option value="A4">A4 na šířku</option><option value="A3">A3 na šířku</option><option value="FHD">Full HD 1920 × 1080</option></select>
     <button class="btn" type="button" id="pdf">Stáhnout PDF</button>
-    <button class="btn" type="button" id="pdfPrint" title="Se spadávkou 3 mm a ořezovými značkami, 300 dpi">PDF k tisku</button>
     <button class="btn ghost" type="button" id="png">Stáhnout PNG</button>
   </div>
   <form class="login" id="loginForm" hidden><label for="heslo" class="sub">Heslo pro úpravy</label><input type="password" id="heslo" autocomplete="current-password" required><button class="btn sm" type="submit">Přihlásit</button><button class="btn ghost sm" type="button" id="loginCancel">Zrušit</button></form>
@@ -534,9 +533,8 @@ async function exportFhd(dl, kind){
   } catch(err){ msg(err && err.code === "declined" ? "" : "Export se nepodařil (" + ((err && (err.code || err.message)) || "chyba") + ")."); }
   finally { host.remove(); btn.disabled = false; }
 }
-$("fmt").addEventListener("change", () => { $("pdfPrint").hidden = $("fmt").value === "FHD"; renderPv(); });
+$("fmt").addEventListener("change", () => renderPv());
 $("pdf").addEventListener("click", () => exportDoc("pdf"));
-$("pdfPrint").addEventListener("click", () => exportDoc("print"));
 $("png").addEventListener("click", () => exportDoc("png"));
 
 renderAll();
